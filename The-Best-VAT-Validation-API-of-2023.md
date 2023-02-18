@@ -1,0 +1,3 @@
+When zero-rating deliveries to VAT-registered consumers in another Member State, you should confirm the authenticity of the customer's VAT registration number. Use the Europa website to verify a customer's number is legitimate.
+When an organization plans to engage independent contractors, for instance, it will check the VAT number. An answer to queries such "does the freelancer have his or her own company?" and "is this company registered with the Tax Authority?" can be found by validating a VAT number.
+Only one "GET" endpoint is supported by the [VAT number Validation API](https://vatcheck.io/). Submit the next inquiry to verify a VAT number. For More Information, [click here](https://vatcheck.io/).
